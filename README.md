@@ -1,33 +1,54 @@
-# Pomodoro Bar
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.png">
+    <img alt="Pomodoro Bar" src="docs/logo-light.png" height="130">
+  </picture>
+</div>
 
-A tiny, fast Pomodoro timer for Windows that lives **on your taskbar**.
+<br>
 
-A small bar sits in the empty part of your taskbar and shows the time left, the name of what you are working on, and the current phase, so you can glance at it any time and remember what you started.
+<div align="center">
+  <a href="https://github.com/grsudeep/pomodoro-bar/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/grsudeep/pomodoro-bar?style=for-the-badge&color=e5503e&label=version"></a>
+  &nbsp;
+  <a href="https://github.com/grsudeep/pomodoro-bar/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/grsudeep/pomodoro-bar/total?style=for-the-badge&color=2ea043&label=downloads"></a>
+  &nbsp;
+  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows11&logoColor=white">
+  &nbsp;
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-lightgrey?style=for-the-badge"></a>
+</div>
 
-| Main window | Taskbar mini-bar |
-|---|---|
-| ![Main window](docs/main-window.png) | ![Mini-bar](docs/mini-bar.png) |
+<br>
 
-## Install (1 minute)
+**Pomodoro Bar** is a tiny, fast Pomodoro timer that sits **on your Windows taskbar**. A small bar shows the time left and the name of what you are working on, so you can glance at it and remember what you started. About 0 % CPU and ~5 MB of memory.
 
-1. Go to the [**Releases**](../../releases/latest) page and download **`PomodoroBar-Setup.exe`**.
-2. Double-click it and press **Install**. That's it.
+**Supports:** Windows 10 and Windows 11.
 
-No administrator rights, nothing else to install. The app starts right away; to keep it on your taskbar, right-click its icon there and choose **Pin to taskbar**.
+<br>
+
+<div align="center">
+  <a href="https://github.com/grsudeep/pomodoro-bar/releases/latest">
+    <img alt="Pomodoro Bar: main window and taskbar mini-bar" src="docs/hero.png" width="100%">
+  </a>
+</div>
+
+<br>
+
+## Download
+
+<div align="center">
+  <a href="https://github.com/grsudeep/pomodoro-bar/releases/latest/download/PomodoroBar-Setup.exe"><img alt="Download for Windows" src="docs/btn-download.svg" width="300"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#how-to-use"><img alt="How to use" src="docs/btn-howto.svg" width="220"></a>
+</div>
+
+<br>
+
+1. Click **Download for Windows** (or get `PomodoroBar-Setup.exe` from the [Releases](https://github.com/grsudeep/pomodoro-bar/releases/latest) page).
+2. Open the file and press **Install**. No administrator rights needed, nothing else to install.
+3. To keep it on your taskbar, right-click its icon there and choose **Pin to taskbar**.
 
 > **"Windows protected your PC"?** The file is not code-signed (that costs money), so SmartScreen shows this for any new app.
 > Click **More info → Run anyway**. The full source code is in this repository if you want to check it, or build it yourself (see below).
-
-Works on Windows 10 and 11. It needs .NET Framework 4.x, which is already part of Windows.
-
-## Uninstall
-
-Any of these:
-
-- **In the app:** Options → **Uninstall…**
-- **Windows Settings → Apps → Installed apps → Pomodoro Bar → Uninstall**
-
-It removes the program, its shortcuts, "Start with Windows" and your saved settings.
 
 ## Features
 
@@ -39,7 +60,7 @@ It removes the program, its shortcuts, "Start with Windows" and your saved setti
 - **Safe**: starting a new timer while one is running asks before replacing it.
 - **Survives a restart**: a running or paused timer picks up where it left off.
 - Taskbar progress bar, flashing icon and a notification when time is up. Follows your light/dark theme.
-- **Very light**: about 0 % CPU and ~5 MB of memory. No internet access, no tracking.
+- **Private**: no internet access, no tracking.
 
 ## How to use
 
@@ -50,6 +71,15 @@ It removes the program, its shortcuts, "Start with Windows" and your saved setti
 - **Options:** edit timer tiles, choose the mini-bar position, start with Windows, auto-start the next phase. A built-in **How to use** page is in there too.
 
 Settings live in `%APPDATA%\PomodoroBar\settings.txt`.
+
+## Uninstall
+
+Any of these:
+
+- **In the app:** Options → **Uninstall…**
+- **Windows Settings → Apps → Installed apps → Pomodoro Bar → Uninstall**
+
+It removes the program, its shortcuts, "Start with Windows" and your saved settings.
 
 ## Build from source
 
@@ -64,7 +94,7 @@ This creates `dist\PomodoroBar-Setup.exe` (the app packed into a one-file instal
 ```
 src/      Program.cs (the app) · Install.cs (install/uninstall helpers) · Setup.cs (the installer) · app.manifest
 assets/   app.ico
-docs/     screenshots
+docs/     images used by this page
 build.ps1
 ```
 
