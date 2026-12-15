@@ -36,7 +36,7 @@
 ## Download
 
 <div align="center">
-  <a href="https://github.com/grsudeep/pomodoro-bar/releases/latest/download/PomodoroBar-Setup.exe"><img alt="Download for Windows" src="docs/btn-download.svg" width="300"></a>
+  <a href="https://github.com/grsudeep/pomodoro-bar/releases/latest/download/PomodoroBar-Setup.exe"><img alt="Download for Windows" src="docs/btn-download.svg" width="340"></a>
   &nbsp;&nbsp;&nbsp;
   <a href="#how-to-use"><img alt="How to use" src="docs/btn-howto.svg" width="220"></a>
 </div>
