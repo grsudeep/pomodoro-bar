@@ -1,0 +1,4 @@
+# build output: upload dist\PomodoroBar-Setup.exe to a GitHub Release instead of committing it
+dist/
+*.exe
+*.bak
